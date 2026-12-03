@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/ezmemcachedcluster",
+    "description": "[Deprecated] A previous labs feature for using memcache(d) for caching DFS Cluster metadata",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/ezmemcachedcluster",
+    "authors": [
+        {
+            "name": "ezcommunity",
+            "homepage": "https://github.com/ezcommunity",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ezmemcachedcluster/issues",
+        "source": "https://github.com/se7enxweb/ezmemcachedcluster"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "deprecated" },
+        "installer-name": "ezmemcachedcluster",
+        "exponential-extension-name": "ezmemcachedcluster",
+        "ezpublish-legacy-extension-name": "ezmemcachedcluster"
+    }
+}

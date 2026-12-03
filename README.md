@@ -134,3 +134,5 @@ If for some reason you need to flush Memcached keys from eZ Publish, you can use
 ```bash
 php bin/php/ezcache.php --clear-id=ezmemcachedcluster
 ```
+
+**Official status:** Officially Deprecated for Exponential 6.

@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Cluster Memcache LS</name>
-        <version>//autogentag//</version>
+        <version>0.0.0.1</version>
+        <status>deprecated</status>
         <copyright>Copyright (C) 2012 eZ Systems AS.</copyright>
         <license>//EZP_LICENSE//</license>
         <info_url></info_url>
